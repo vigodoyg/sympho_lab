@@ -1,3 +1,9 @@
+# No sé si se vaya a leer esto, pero, en resumen esta idea surgio en base a las salidas de "banda" que tuve con mis amigos cuando era un poco mas joven
+# enotnces como vi de primera mano como funciona el negocio de sala de ensayos, decidí utilizarlo de idea para el examen, ya que
+# encaja completamente con lo requerido (a excepción de el plan de grabacion que fue algo  para que encajara con la pauta), lo demás fue
+# aplicar el mismo plan de negocio a java
+
+
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/

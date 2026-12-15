@@ -35,6 +35,9 @@ create table reserva_grabacion (
 );
 
 insert into cliente (nombre, telefono) values
+
+
+                                           ('@1diotek333', '+56956209908'),
                                            ('Los buques', '+56912345678'),
                                            ('31 gramos', '+56911111111'),
                                            ('Los Crustaceos', '+56922222222');
